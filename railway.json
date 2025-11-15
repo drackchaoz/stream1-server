@@ -1,0 +1,9 @@
+{
+  "name": "stream1-server",
+  "build": {
+    "builder": "dockerfile"
+  },
+  "deploy": {
+    "restartPolicyType": "ON_FAILURE"
+  }
+}
